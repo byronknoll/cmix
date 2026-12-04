@@ -762,7 +762,7 @@ struct RunContextMap {
   U8 tmp[B];
   U32 n;
   void Init(int m,int rcm_ml=8){ 
-    alloc1(t,m,ptr,64);  
+    alloc1(t,m+64,ptr,64);  
     n=(m/B-1);
     for (int r=0;r<B;r++) tmp[r]=0;
     cp=&t[0]+1;
